@@ -1,0 +1,21 @@
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Vite Build
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+mongo-data/
+
+# Coverage
+coverage/
